@@ -1,0 +1,8 @@
+{
+  "name": "claude-reframing-skill",
+  "description": "A skill that breaks through cognitive boundaries by validating and reframing problems before solving them. Prevents X-Y problems and surfaces expert-level perspectives the user may not know to ask for.",
+  "author": {
+    "name": "firfisa",
+    "email": "firfis@qq.com"
+  }
+}
